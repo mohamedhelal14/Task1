@@ -1,11 +1,14 @@
-/* Google Font */
+
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
+
+
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body{
@@ -14,139 +17,283 @@ body{
 
     background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
 
-    color:white;
+    color: white;
 
-    padding:40px;
-    
+    min-height: 100vh;
+
+    padding: 40px;
 }
 
 
 
+.container{
+
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    background: rgba(255,255,255,.05);
+
+    backdrop-filter: blur(12px);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.4);
+
+    transition: .4s;
+}
+
+.container:hover{
+
+    transform: translateY(-5px);
+}
 
 
 
 h1{
 
-    text-align:center;
+    text-align: center;
 
-    font-size:55px;
+    font-size: 3.5rem;
 
-    color:#38bdf8;
+    color: #38bdf8;
 
-    margin-bottom:15px;
+    margin-bottom: 15px;
+}
+
+h1::after{
+
+    content: "";
+
+    display: block;
+
+    width: 120px;
+
+    height: 4px;
+
+    background: #38bdf8;
+
+    margin: 15px auto;
+
+    border-radius: 20px;
 }
 
 
 
 .profile-img{
 
-    display:block;
+    display: block;
 
-    width:220px;
+    width: 100%;
 
-    height:220px;
+    max-width: 230px;
 
-    margin:20px auto;
+    height: 230px;
 
-    border-radius:50%;
+    margin: 25px auto;
 
-    object-fit:cover;
+    border-radius: 50%;
 
-    border:5px solid #38bdf8;
+    object-fit: cover;
 
-    box-shadow:0 0 25px rgba(56,189,248,.6);
-    
+    object-position: center;
 
-    transition:.5s;
+    border: 5px solid #38bdf8;
+
+    box-shadow: 0 0 30px rgba(56,189,248,.6);
+
+    transition: .5s;
 }
 
 .profile-img:hover{
 
-    transform:scale(1.08);
+    transform: scale(1.08);
 
-    box-shadow:0 0 35px #38bdf8;
+    box-shadow: 0 0 40px #38bdf8;
 }
-
 
 
 
 h2{
 
-    margin-top:40px;
+    color: #38bdf8;
 
-    margin-bottom:15px;
+    margin-top: 35px;
 
-    color:#38bdf8;
+    margin-bottom: 15px;
 
-    border-left:5px solid #38bdf8;
+    border-left: 5px solid #38bdf8;
 
-    padding-left:15px;
+    padding-left: 15px;
+
+    transition: .3s;
+}
+
+h2:hover{
+
+    padding-left: 25px;
+
+    color: #67e8f9;
 }
 
 
 
 p{
 
-    font-size:18px;
+    color: #d1d5db;
 
-    color:#d1d5db;
+    font-size: 1.1rem;
 
-    margin-bottom:15px;
+    line-height: 1.8;
 }
 
 
 
-ul,
+
+ul{
+
+    list-style: none;
+
+    margin-top: 15px;
+}
+
+ul li{
+
+    display: inline-block;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 10px 18px;
+
+    margin: 8px;
+
+    border-radius: 20px;
+
+    transition: .3s;
+}
+
+ul li:hover{
+
+    background: #38bdf8;
+
+    transform: translateY(-4px);
+}
+
+
+
 ol{
 
-    margin-left:25px;
+    margin-left: 20px;
 
-    color:#d1d5db;
+    color: #d1d5db;
 }
 
-li{
+ol li{
 
-    margin-bottom:10px;
+    background: rgba(255,255,255,.08);
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    transition: .3s;
 }
 
+ol li:hover{
 
-
-a{
-
-    display:inline-block;
-
-    margin:10px 10px 0 0;
-
-    padding:12px 22px;
-
-    text-decoration:none;
-
-    color:white;
-
-    background:#2563eb;
-
-    border-radius:10px;
-
-    transition:.4s;
+    background: rgba(255,255,255,.15);
 }
 
 
-a:hover{
 
-    background:#38bdf8;
+.social-links{
 
-    color:#111827;
+    display: flex;
 
-    transform:translateY(-5px);
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-top: 20px;
 }
+
+.social-links a{
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #2563eb;
+
+    padding: 12px 24px;
+
+    border-radius: 10px;
+
+    transition: .4s;
+}
+
+.social-links a:hover{
+
+    background: #38bdf8;
+
+    color: #111827;
+
+    transform: translateY(-5px);
+}
+
+
 
 
 
 footer{
 
-    margin-top:50px;
+    margin-top: 40px;
 
-    text-align:center;
+    border-top: 1px solid rgba(255,255,255,.2);
 
-    color:#94a3b8;
+    padding-top: 20px;
+
+    text-align: center;
+
+    color: #94a3b8;
+}
+
+
+
+
+
+
+@media (max-width:768px){
+
+    h1{
+
+        font-size:2.5rem;
+    }
+
+    .container{
+
+        padding:25px;
+    }
+
+    .profile-img{
+
+        max-width:180px;
+
+        height:180px;
+    }
+
+    p{
+
+        font-size:1rem;
+    }
 }
